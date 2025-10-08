@@ -1,0 +1,99 @@
+
+.page-wrap.small {
+  max-width: 480px; 
+  margin: 80px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.page-wrap.small:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+.page-wrap.small h2 {
+  color: #0f365b;
+  margin-bottom: 24px;
+  font-size: 28px;
+  text-align: center;
+}
+
+
+.page-wrap.small form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.form-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+
+.form-row label {
+  flex: 0 0 100px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+
+.form-row input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #080808;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.form-row input:focus {
+  outline: none;
+  border-color: #0b8d97;
+  box-shadow: 0 0 0 3px rgba(11, 141, 151, 0.15);
+}
+
+
+.page-wrap.small form button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #9fafda, #032c5b);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.page-wrap.small form button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #3765a1, #0b8d97);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.page-wrap.small .alert {
+  color: #d14343;
+  font-weight: 500;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.page-wrap.small .hint {
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  margin-top: 14px;
+}
+
+

@@ -1,0 +1,68 @@
+
+.page-wrap {
+  max-width: 980px;
+  margin: 32px auto;
+  padding: 20px;
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+
+.page-wrap h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #0b1d56;
+  text-align: center;
+}
+
+
+.simpletbl {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease;
+}
+
+.simpletbl:hover {
+  transform: translateY(-2px);
+}
+
+.simpletbl th,
+.simpletbl td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+}
+
+.simpletbl th {
+  background-color: #f0f1f5;
+  font-weight: 600;
+  color: #0b8d97;
+}
+
+.simpletbl td:nth-child(4) {
+  font-weight: 600;
+}
+
+.simpletbl td:nth-child(4):contains('Success') {
+  color: #28a745;
+}
+
+.simpletbl td:nth-child(4):contains('Failed') {
+  color: #dc3545;
+}
+
+
+@media (max-width: 768px) {
+  .simpletbl {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+

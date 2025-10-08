@@ -1,0 +1,205 @@
+/* Reset & Basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  background-color: #f5f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Page Wrappers */
+.page-wrap {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+/* Small Card Forms (Login) */
+.small {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Input, Select, Button */
+input,
+select,
+button {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #0994a7;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.15);
+}
+
+button {
+  background: linear-gradient(90deg, #0b8d97, #00c6c6);
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00c6c6, #0b8d97);
+  transform: translateY(-2px);
+}
+
+/* Alerts */
+.alert {
+  margin-top: 12px;
+  color: #d14343;
+  font-weight: 500;
+}
+
+/* Success & Error Messages */
+.success-msg {
+  margin-top: 8px;
+  color: #28a745;
+  font-weight: 500;
+}
+.error-msg {
+  margin-top: 8px;
+  color: #d14343;
+  font-weight: 500;
+}
+
+/* Stats / Cards (Bus list) */
+.stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.card,
+.buscard {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 140px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover,
+.buscard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Bus Card Layout */
+.buscard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Booking Form */
+.booking-form {
+  margin-top: 24px;
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+/* Table (Booking History) */
+.simpletbl {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.simpletbl th,
+.simpletbl td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.simpletbl th {
+  background-color: #f0f1f5;
+  font-weight: 600;
+}
+
+.simpletbl tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-inner {
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  min-width: 320px;
+  max-width: 90%;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hint Text */
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #666;
+}
+
+
+
+
+
