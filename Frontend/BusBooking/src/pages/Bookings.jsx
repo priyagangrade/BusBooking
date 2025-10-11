@@ -3,8 +3,8 @@ import { getBookings } from '../apiClient';
 import "../styles/Bookings.css"
 
 export default function Bookings() {
-  const token = localStorage.getItem('bus_token');
-  const userId = localStorage.getItem('bus_userId');
+  const token = sessionStorage.getItem('bus_token');
+const userId = sessionStorage.getItem('bus_userId');
   const [list, setList] = useState([]);
 
   useEffect(() => {
